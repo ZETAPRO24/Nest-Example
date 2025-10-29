@@ -1,0 +1,5 @@
+// src/application/dtos/create-user.dto.ts
+export class CreateUserDto {
+  email: string;
+  name: string;
+}
